@@ -23,7 +23,7 @@
                                             v-for="item, key in compare.items"
                                         >
                                             <button
-                                                class="absolute top-1 right-1 cursor-pointer p-2.5 hover:bg transition rounded-full group"
+                                                class="absolute top-1 right-1 cursor-pointer p-2.5 z-10 hover:bg transition rounded-full group"
                                                 v-on:click.prevent="compare.remove(item.uid)"
                                             >
                                                 <x-heroicon-o-x-mark stroke-width="3" class="size-4 text-muted group-hover:text transition" />
