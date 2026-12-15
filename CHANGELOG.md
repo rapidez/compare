@@ -1,6 +1,12 @@
 # Changelog 
 
-[Unreleased changes](https://github.com/rapidez/compare/compare/5.1.0...master)
+[Unreleased changes](https://github.com/rapidez/compare/compare/5.1.1...5.1.1)
+## [5.1.1](https://github.com/rapidez/compare/releases/tag/5.1.1) - 2026-12-15
+
+### Fixed
+
+- Z-index on the remove button to make it accessible (#22)
+
 ## [5.1.0](https://github.com/rapidez/compare/releases/tag/5.1.0) - 2026-09-30
 
 ### Changed
